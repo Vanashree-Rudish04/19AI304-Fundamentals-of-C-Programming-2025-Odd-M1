@@ -26,6 +26,7 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+````
 #include <stdio.h>
 
 int main(void) {
@@ -41,6 +42,7 @@ int main(void) {
 
     return 0;
 }
+````
 # Output:
 <img width="1376" height="296" alt="image" src="https://github.com/user-attachments/assets/a2345ff3-9a3e-4e3f-ada2-37e1d5329d2d" />
 
@@ -74,6 +76,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+```
 #include <stdio.h>
 
 #define PI 3.14159
@@ -86,6 +89,7 @@ int main(void) {
 
     return 0;
 }
+```
 
 # Output:
 <img width="1367" height="294" alt="image" src="https://github.com/user-attachments/assets/00e355bc-3bc9-4333-93e3-f3e6503dff8e" />
@@ -113,6 +117,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+```
 #include <stdio.h>
 
 int main(void) {
@@ -128,6 +133,7 @@ int main(void) {
 
     return 0;
 }
+```
 # Output:
 <img width="1384" height="304" alt="c module 1c" src="https://github.com/user-attachments/assets/ef9263ae-e747-47a2-9d94-2380429511ce" />
 
@@ -171,6 +177,7 @@ Thus, the C program demonstrating the `int`, `float`, `double`, and `char` data 
 ### Step 8:   
   Stop
 # Program:
+```
 #include <stdio.h>
 
 int main(void) {
@@ -202,6 +209,7 @@ int main(void) {
 
     return 0;
 }
+```
 # Output:
 <img width="1382" height="307" alt="image" src="https://github.com/user-attachments/assets/02f1d821-252e-4e01-a216-a64528c99b60" />
 
@@ -249,6 +257,7 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+```
 #include <stdio.h>
 
 int main(void) {
@@ -270,6 +279,7 @@ int main(void) {
 
     return 0;
 }
+```
 # Output:
 <img width="1374" height="303" alt="image" src="https://github.com/user-attachments/assets/910ae4f7-3db0-46e8-9bbb-e21dd5243333" />
 
